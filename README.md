@@ -1,5 +1,7 @@
 # Affixio MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-affixio-affixio-mcp-a6b0292f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-affixio-affixio-mcp-a6b0292f)
+
 ## Hosted AffixIO verification server
 
 For OAuth access to proof verification, permission checks, revocation status and Merkle audit evidence, connect to **https://www.affix-io.com/mcp/**. See the [hosted install guide](docs/hosted-mcp.md) and [directory profile](docs/directory-profile.md). The hosted service and the local stdio package below have different tools and authentication requirements.
